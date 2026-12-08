@@ -1,0 +1,119 @@
+{
+  "version": 2,
+  "revision": 5,
+  "groups": [
+    {
+      "id": "work",
+      "name": "Work systems",
+      "collapsed": false
+    },
+    {
+      "id": "personal",
+      "name": "Personal finance",
+      "collapsed": false
+    }
+  ],
+  "apps": [
+    {
+      "id": "1",
+      "name": "SolarWise Management",
+      "url": "https://solarwise-server.tailbff48f.ts.net/",
+      "localUrl": "",
+      "remoteUrl": "",
+      "mode": "primary",
+      "icon": "☀️",
+      "iconMode": "emoji",
+      "color": "#fff1cc",
+      "group": "work",
+      "favorite": true,
+      "hidden": false,
+      "newTab": false,
+      "opens": 0,
+      "lastOpened": 0
+    },
+    {
+      "id": "2",
+      "name": "SolarWise Structure",
+      "url": "https://solarwise-server.tailbff48f.ts.net:8443/",
+      "localUrl": "",
+      "remoteUrl": "",
+      "mode": "primary",
+      "icon": "📐",
+      "iconMode": "emoji",
+      "color": "#d9f3fa",
+      "group": "work",
+      "favorite": false,
+      "hidden": false,
+      "newTab": false,
+      "opens": 1,
+      "lastOpened": 1796763285386
+    },
+    {
+      "id": "3",
+      "name": "FEFCO Systems",
+      "url": "https://script.google.com/macros/s/AKfycbzFdznm5P-aSr500pORk0HIsP--7-85BLbdtn1Ez8hpASUpoQiV9EHd1plAUvdCwBec/exec",
+      "localUrl": "",
+      "remoteUrl": "",
+      "mode": "primary",
+      "icon": "🏢",
+      "iconMode": "emoji",
+      "color": "#e0e9ff",
+      "group": "work",
+      "favorite": false,
+      "hidden": false,
+      "newTab": false,
+      "opens": 0,
+      "lastOpened": 0
+    },
+    {
+      "id": "4",
+      "name": "Paywise Personal",
+      "url": "https://script.google.com/macros/s/AKfycbxxocepyc1OLdoOpXYrukydyKvxtqshoprsSwPGhq97T4t9QxW6UkuUebHvRUi7jNLoEQ/exec",
+      "localUrl": "",
+      "remoteUrl": "",
+      "mode": "primary",
+      "icon": "💳",
+      "iconMode": "emoji",
+      "color": "#ede1ff",
+      "group": "personal",
+      "favorite": true,
+      "hidden": false,
+      "newTab": false,
+      "opens": 0,
+      "lastOpened": 0
+    },
+    {
+      "id": "5",
+      "name": "Paywise Subscriptions",
+      "url": "https://script.google.com/macros/s/AKfycbyJa2-hByPVxCj8xsD2-0sT_HefxRfLlkuhAV0l9UPhBeaqFj7GUKmO-To6RODfWIgu/exec",
+      "localUrl": "",
+      "remoteUrl": "",
+      "mode": "primary",
+      "icon": "🔄",
+      "iconMode": "emoji",
+      "color": "#d9f5e6",
+      "group": "personal",
+      "favorite": false,
+      "hidden": false,
+      "newTab": false,
+      "opens": 0,
+      "lastOpened": 0
+    }
+  ],
+  "settings": {
+    "theme": "midnight",
+    "wallpaper": "",
+    "brightness": 65,
+    "blur": 3,
+    "columns": 4,
+    "iconSize": 64,
+    "shape": "rounded",
+    "labels": true,
+    "groups": true,
+    "dock": true,
+    "health": true,
+    "offline": false,
+    "recent": false,
+    "frequent": false
+  }
+}
